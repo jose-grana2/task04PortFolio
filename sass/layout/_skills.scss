@@ -1,0 +1,64 @@
+@use '../abstracts' as *;
+
+// SVG rings — reused from hero (bottom-right corner of skills)
+$rings-svg: url("data:image/svg+xml,%3Csvg width='530' height='220' xmlns='http://www.w3.org/2000/svg'%3E%3Cellipse cx='265' cy='110' rx='264' ry='109' fill='none' stroke='%23333' stroke-width='1'/%3E%3Cellipse cx='265' cy='110' rx='210' ry='83' fill='none' stroke='%23333' stroke-width='1'/%3E%3Cellipse cx='265' cy='110' rx='158' ry='60' fill='none' stroke='%23333' stroke-width='1'/%3E%3C/svg%3E");
+
+.skills {
+  position: relative;
+  border-top: 1px solid rgba($color-text, 0.2);
+  border-bottom: 1px solid rgba($color-text, 0.2);
+  padding-block: 40px;
+  overflow: hidden;
+
+  // Decorative rings — bottom-right
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    right: -220px;
+    width: 530px;
+    height: 220px;
+    background: $rings-svg no-repeat;
+    pointer-events: none;
+
+    @include tablet {
+      right: -150px;
+    }
+  }
+
+  @include tablet {
+    padding-block: 52px;
+  }
+
+  @include desktop {
+    padding-block: 72px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    position: relative;
+    z-index: 1;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 52px 0;
+    }
+
+    @include desktop {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 58px 0;
+    }
+  }
+
+  // ul[role=list] (0,1,1) overrides .container padding-inline-start (0,1,0).
+  // .skills .skills__list (0,2,0) wins and restores the left padding.
+  .skills__list {
+    padding-inline-start: $container-pad-mobile;
+
+    @include tablet {
+      padding-inline-start: $container-pad-tablet;
+    }
+  }
+}

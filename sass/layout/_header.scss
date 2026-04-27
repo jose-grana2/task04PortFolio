@@ -1,0 +1,28 @@
+@use '../abstracts' as *;
+
+.site-header {
+  padding-block: 20px;
+
+  @include tablet {
+    padding-block: 30px;
+  }
+
+  @include desktop {
+    padding-block: 40px;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  // Social icons hidden on mobile (visible in footer instead)
+  &__social {
+    display: none;
+
+    @include tablet {
+      display: flex;
+    }
+  }
+}

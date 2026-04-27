@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adam Keyes | Front-end Developer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a href="#" class="logo" aria-label="Adam Keyes - Home">adamkeyes</a>
+
+      <ul class="social-list site-header__social" role="list">
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="GitHub profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M10 .2A10 10 0 0 0 6.84 19.7c.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85 0 1.34-.01 2.42-.01 2.75 0 .27.18.58.69.48A10 10 0 0 0 10 .2"/>
+            </svg>
+          </a>
+        </li>
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="Frontend Mentor profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M10 0C4.478 0 0 4.478 0 10s4.478 10 10 10 10-4.478 10-10S15.522 0 10 0zm4.988 5H9.044v1.994H13v2.012H9.044v6H7V5h7.988v.001z"/>
+            </svg>
+          </a>
+        </li>
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="LinkedIn profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M17.04 17.04h-2.96v-4.64c0-1.11-.02-2.53-1.54-2.53-1.54 0-1.78 1.2-1.78 2.45v4.72H7.8V7.5h2.84v1.3h.04c.4-.75 1.36-1.54 2.8-1.54 3 0 3.56 1.97 3.56 4.54v5.24M4.46 6.2a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44m1.48 10.84H2.98V7.5h2.96v9.54M18.52 0H1.48C.66 0 0 .64 0 1.44v17.12C0 19.36.66 20 1.48 20h17.04c.82 0 1.48-.64 1.48-1.44V1.44C20 .64 19.34 0 18.52 0"/>
+            </svg>
+          </a>
+        </li>
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="Twitter profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M20 2.17a8.2 8.2 0 0 1-2.36.65 4.1 4.1 0 0 0 1.8-2.27 8.2 8.2 0 0 1-2.6 1A4.1 4.1 0 0 0 9.85 5.2a11.65 11.65 0 0 1-8.45-4.28 4.1 4.1 0 0 0 1.27 5.47A4.07 4.07 0 0 1 .8 5.88v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.1 4.1 0 0 0 3.83 2.85A8.23 8.23 0 0 1 0 14.55a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.25 11.68-11.67l-.01-.53A8.34 8.34 0 0 0 20 2.17"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">
+            Nice to meet you! I&rsquo;m <span class="hero__highlight">Adam Keyes</span>.
+          </h1>
+          <p class="hero__text">
+            Based in the UK, I&rsquo;m a front-end developer passionate about building accessible web apps that users love.
+          </p>
+          <a href="#contact" class="link link--underline hero__cta">Contact me</a>
+        </div>
+
+        <figure class="hero__media">
+          <picture>
+            <source media="(min-width: 1024px)" srcset="img/adamkeys.png">
+            <source media="(min-width: 768px)" srcset="img/adamkeys.png">
+            <img src="img/adamkeys.png" alt="Portrait of Adam Keyes" class="hero__image">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================= SKILLS ============================= -->
+    <section class="skills" aria-label="Technical skills">
+      <ul class="skills__list container" role="list">
+        <li class="skill">
+          <h2 class="skill__name">HTML</h2>
+          <p class="skill__experience">4 Years Experience</p>
+        </li>
+        <li class="skill">
+          <h2 class="skill__name">CSS</h2>
+          <p class="skill__experience">4 Years Experience</p>
+        </li>
+        <li class="skill">
+          <h2 class="skill__name">Javascript</h2>
+          <p class="skill__experience">4 Years Experience</p>
+        </li>
+        <li class="skill">
+          <h2 class="skill__name">Accessibility</h2>
+          <p class="skill__experience">4 Years Experience</p>
+        </li>
+        <li class="skill">
+          <h2 class="skill__name">React</h2>
+          <p class="skill__experience">3 Years Experience</p>
+        </li>
+        <li class="skill">
+          <h2 class="skill__name">Sass</h2>
+          <p class="skill__experience">3 Years Experience</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============================= PROJECTS ============================= -->
+    <section class="projects" aria-labelledby="projects-title">
+      <div class="projects__inner container">
+        <header class="projects__header">
+          <h2 class="projects__title" id="projects-title">Projects</h2>
+          <a href="#contact" class="link link--underline projects__cta">Contact me</a>
+        </header>
+
+        <ul class="projects__list" role="list">
+          <li class="project">
+            <a href="#" class="project__media-link" aria-label="View Design Portfolio project">
+              <picture>
+                <img src="img/project-design-portfolio.png" alt="" class="project__image">
+              </picture>
+              <div class="project__overlay">
+                <span class="link link--underline">View project</span>
+                <span class="link link--underline">View code</span>
+              </div>
+            </a>
+            <h3 class="project__title">Design Portfolio</h3>
+            <ul class="project__tags" role="list">
+              <li class="project__tag">HTML</li>
+              <li class="project__tag">CSS</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link link--underline">View project</a>
+              <a href="#" class="link link--underline">View code</a>
+            </div>
+          </li>
+
+          <li class="project">
+            <a href="#" class="project__media-link" aria-label="View E-Learning Landing Page project">
+              <picture>
+                <img src="img/project-e-learning.png" alt="" class="project__image">
+              </picture>
+              <div class="project__overlay">
+                <span class="link link--underline">View project</span>
+                <span class="link link--underline">View code</span>
+              </div>
+            </a>
+            <h3 class="project__title">E-Learning Landing Page</h3>
+            <ul class="project__tags" role="list">
+              <li class="project__tag">HTML</li>
+              <li class="project__tag">CSS</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link link--underline">View project</a>
+              <a href="#" class="link link--underline">View code</a>
+            </div>
+          </li>
+
+          <li class="project">
+            <a href="#" class="project__media-link" aria-label="View Todo Web App project">
+              <picture>
+                <img src="img/project-todo.png" alt="" class="project__image">
+              </picture>
+              <div class="project__overlay">
+                <span class="link link--underline">View project</span>
+                <span class="link link--underline">View code</span>
+              </div>
+            </a>
+            <h3 class="project__title">Todo Web App</h3>
+            <ul class="project__tags" role="list">
+              <li class="project__tag">HTML</li>
+              <li class="project__tag">CSS</li>
+              <li class="project__tag">Javascript</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link link--underline">View project</a>
+              <a href="#" class="link link--underline">View code</a>
+            </div>
+          </li>
+
+          <li class="project">
+            <a href="#" class="project__media-link" aria-label="View Entertainment Web App project">
+              <picture>
+                <img src="img/project-entertainment.png" alt="" class="project__image">
+              </picture>
+              <div class="project__overlay">
+                <span class="link link--underline">View project</span>
+                <span class="link link--underline">View code</span>
+              </div>
+            </a>
+            <h3 class="project__title">Entertainment Web App</h3>
+            <ul class="project__tags" role="list">
+              <li class="project__tag">HTML</li>
+              <li class="project__tag">CSS</li>
+              <li class="project__tag">Javascript</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link link--underline">View project</a>
+              <a href="#" class="link link--underline">View code</a>
+            </div>
+          </li>
+
+          <li class="project">
+            <a href="#" class="project__media-link" aria-label="View Memory Game project">
+              <picture>
+                <img src="img/project-memory.png" alt="" class="project__image">
+              </picture>
+              <div class="project__overlay">
+                <span class="link link--underline">View project</span>
+                <span class="link link--underline">View code</span>
+              </div>
+            </a>
+            <h3 class="project__title">Memory Game</h3>
+            <ul class="project__tags" role="list">
+              <li class="project__tag">HTML</li>
+              <li class="project__tag">CSS</li>
+              <li class="project__tag">Javascript</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link link--underline">View project</a>
+              <a href="#" class="link link--underline">View code</a>
+            </div>
+          </li>
+
+          <li class="project">
+            <a href="#" class="project__media-link" aria-label="View Art Gallery Showcase project">
+              <picture>
+                <img src="img/project-art-gallery.png" alt="" class="project__image">
+              </picture>
+              <div class="project__overlay">
+                <span class="link link--underline">View project</span>
+                <span class="link link--underline">View code</span>
+              </div>
+            </a>
+            <h3 class="project__title">Art Gallery Showcase</h3>
+            <ul class="project__tags" role="list">
+              <li class="project__tag">HTML</li>
+              <li class="project__tag">CSS</li>
+              <li class="project__tag">Javascript</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link link--underline">View project</a>
+              <a href="#" class="link link--underline">View code</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================= CONTACT ============================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__inner container">
+        <div class="contact__intro">
+          <h2 class="contact__title" id="contact-title">Contact</h2>
+          <p class="contact__text">
+            I would love to hear about your project and how I could help. Please fill in the form, and I&rsquo;ll get back to you as soon as possible.
+          </p>
+        </div>
+
+        <form class="contact__form form" novalidate>
+          <div class="form__field">
+            <label for="name" class="u-visually-hidden">Name</label>
+            <input type="text" id="name" name="name" class="form__input" placeholder="Name" required>
+          </div>
+
+          <div class="form__field form__field--error">
+            <label for="email" class="u-visually-hidden">Email</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="Email" required aria-describedby="email-error">
+            <p class="form__error" id="email-error">Sorry, invalid format here</p>
+          </div>
+
+          <div class="form__field">
+            <label for="message" class="u-visually-hidden">Message</label>
+            <textarea id="message" name="message" class="form__input form__input--textarea" placeholder="Message" rows="3" required></textarea>
+          </div>
+
+          <button type="submit" class="link link--underline form__submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="site-footer__inner container">
+      <a href="#" class="logo" aria-label="Adam Keyes - Home">adamkeyes</a>
+
+      <ul class="social-list site-footer__social" role="list">
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="GitHub profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M10 .2A10 10 0 0 0 6.84 19.7c.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85 0 1.34-.01 2.42-.01 2.75 0 .27.18.58.69.48A10 10 0 0 0 10 .2"/>
+            </svg>
+          </a>
+        </li>
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="Frontend Mentor profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M10 0C4.478 0 0 4.478 0 10s4.478 10 10 10 10-4.478 10-10S15.522 0 10 0zm4.988 5H9.044v1.994H13v2.012H9.044v6H7V5h7.988v.001z"/>
+            </svg>
+          </a>
+        </li>
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="LinkedIn profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M17.04 17.04h-2.96v-4.64c0-1.11-.02-2.53-1.54-2.53-1.54 0-1.78 1.2-1.78 2.45v4.72H7.8V7.5h2.84v1.3h.04c.4-.75 1.36-1.54 2.8-1.54 3 0 3.56 1.97 3.56 4.54v5.24M4.46 6.2a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44m1.48 10.84H2.98V7.5h2.96v9.54M18.52 0H1.48C.66 0 0 .64 0 1.44v17.12C0 19.36.66 20 1.48 20h17.04c.82 0 1.48-.64 1.48-1.44V1.44C20 .64 19.34 0 18.52 0"/>
+            </svg>
+          </a>
+        </li>
+        <li class="social-list__item">
+          <a href="#" class="social-list__link" aria-label="Twitter profile">
+            <svg class="social-list__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M20 2.17a8.2 8.2 0 0 1-2.36.65 4.1 4.1 0 0 0 1.8-2.27 8.2 8.2 0 0 1-2.6 1A4.1 4.1 0 0 0 9.85 5.2a11.65 11.65 0 0 1-8.45-4.28 4.1 4.1 0 0 0 1.27 5.47A4.07 4.07 0 0 1 .8 5.88v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.1 4.1 0 0 0 3.83 2.85A8.23 8.23 0 0 1 0 14.55a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.25 11.68-11.67l-.01-.53A8.34 8.34 0 0 0 20 2.17"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

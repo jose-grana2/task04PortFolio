@@ -1,0 +1,32 @@
+@use '../abstracts' as *;
+
+.social-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @include tablet {
+    gap: 32px;
+  }
+
+  &__link {
+    color: $color-text;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s ease;
+
+    @include reduce-motion {
+      transition: none;
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $color-accent;
+    }
+  }
+
+  &__icon {
+    width: 20px;
+    height: 20px;
+  }
+}
